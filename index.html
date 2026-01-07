@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Secte*</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: '#3f6f3e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-inter bg-black text-white">
+
+<!-- Navbar -->
+<header class="fixed w-full z-50 bg-white text-black shadow">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <div class="flex items-center gap-2 font-bold text-lg">
+      <div class="w-8 h-8 bg-black text-white flex items-center justify-center rounded">S</div>
+      Secte*
+    </div>
+
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#" class="hover:text-primary">Home</a>
+      <a href="#" class="hover:text-primary">Ayam Pop</a>
+      <a href="#" class="hover:text-primary">Burger</a>
+      <a href="#" class="hover:text-primary">Tentang Kami</a>
+      <a href="#" class="hover:text-primary">Kontak</a>
+    </nav>
+
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden bg-white px-6 pb-4 text-black">
+    <a href="#" class="block py-2">Home</a>
+    <a href="#" class="block py-2">Ayam Pop</a>
+    <a href="#" class="block py-2">Burger</a>
+    <a href="#" class="block py-2">Tentang Kami</a>
+    <a href="#" class="block py-2">Kontak</a>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="pt-32 pb-24 md:pb-32 bg-gradient-to-br from-black via-black to-green-950">
+  <div class="max-w-7xl mx-auto px-6 grid gap-12 md:grid-cols-2 items-center">
+
+    <!-- Text -->
+    <div class="space-y-6">
+      <h1 class="text-5xl md:text-6xl font-bold">
+        Secte<span class="text-primary">*</span>
+      </h1>
+
+      <p class="text-gray-300 max-w-lg">
+        Pengalaman kuliner premium yang menggabungkan dua konsep restoran unik
+        dalam satu brand yang konsisten dan berkarakter.
+      </p>
+
+      <div class="flex gap-4">
+        <button class="px-6 py-3 bg-primary rounded-full font-medium hover:opacity-90 transition">
+          Ayam Pop
+        </button>
+        <button class="px-6 py-3 border border-white rounded-full hover:bg-white hover:text-black transition">
+          Burger
+        </button>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="w-full">
+      <div class="relative w-full aspect-[4/3] md:aspect-[16/10] overflow-hidden rounded-2xl shadow-lg">
+        <img
+          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/restoran-modern-dengan-makanan-lezat-ajSBODgGoXa2eDddVU71SMg9U9rhCF.jpg"
+          alt="Restaurant"
+          class="w-full h-full object-cover transition-transform duration-500 md:hover:scale-105"
+        />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-400 text-center py-6 text-sm">
+  © Secte* — All Rights Reserved
+</footer>
+
+<!-- JS -->
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>
